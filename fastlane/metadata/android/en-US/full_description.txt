@@ -1,0 +1,5 @@
+Explore beyond the reaches of the Internet with Foxfire.
+
+Foxfire is an offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting. Navigate with beacons, paths, backtrack, and offline maps; track sunrise/sunset and tides; monitor barometric weather trends; and use built-in survival utilities like flashlight, whistle, clinometer, and field guides without an Internet connection.
+
+Licensed under the MIT License.

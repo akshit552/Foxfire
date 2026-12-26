@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <com.kylecorry.trail_sense.shared.views.Toolbar
+        android:id="@+id/climate_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:rightButtonIcon="@drawable/ic_location"
+        app:title="@string/tool_climate" />
+
+    <ScrollView
+        android:id="@+id/climate_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/default_bottom_margin">
+
+            <com.kylecorry.trail_sense.shared.views.DatePickerView
+                android:id="@+id/display_date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.App.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp">
+
+                <com.kylecorry.trail_sense.shared.views.chart.StatChartView
+                    android:id="@+id/climate_chart"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:id="@+id/climate_zone_title"
+                style="@style/Widget.App.RowTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                tools:text="@string/climate_continental" />
+
+            <TextView
+                android:id="@+id/climate_zone_description"
+                style="@style/Widget.App.SupportingText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                tools:text="@string/climate_continental_description" />
+
+            <TextView
+                android:id="@+id/ecology"
+                style="@style/Widget.App.SectionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="16dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/ecology" />
+
+            <com.google.android.material.divider.MaterialDivider
+                android:id="@+id/ecology_divider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/list_divider_inset"
+                android:layout_marginTop="8dp" />
+
+            <com.kylecorry.andromeda.views.list.AndromedaListView
+                android:id="@+id/ecology_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
